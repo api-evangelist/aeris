@@ -169,6 +169,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Aeris Iot Accelerator Overlay](https://apis.io/overlays/aeris/aeris-iot-accelerator-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aeris API Rules](https://apis.io/rules/aeris/aeris-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -195,6 +201,12 @@ Published request limits.
 
 - [Aeris Rate Limits](https://apis.io/rate-limits/aeris/aeris-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Aeris Finops](https://apis.io/finops/aeris/aeris-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -213,18 +225,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 64.0** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
 | Contract quality | 56.3 |
-| Contract governance | 18.2 |
-| Operational transparency | 50.0 |
+| Contract governance | 31.8 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 70.8 |
-| Access clarity | 50.0 |
+| Access clarity | 57.4 |
 
-**Agent readiness 40.9** — agent-native
+**Agent readiness 40.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -249,8 +261,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 44.2** — Telecommunications
+**Regulatory alignment 39.2** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeris/](https://apis.io/providers/aeris/).
 
